@@ -1,0 +1,43 @@
+{
+  "total_invocations": 5,
+  "total_queries": 8,
+  "total_weather_api_requests": 6,
+  "total_llm_input_tokens": 15420,
+  "total_llm_output_tokens": 890,
+  "total_llm_tokens": 16310,
+  "total_estimated_cost": 0.002847,
+  "first_used": "2026-02-14T10:30:00.000000",
+  "last_used": "2026-02-14T15:45:30.123456",
+  "invocations": [
+    {
+      "timestamp": "2026-02-14T10:30:00.000000",
+      "mode": "single",
+      "queries": 1,
+      "weather_api_requests": 1,
+      "llm_input_tokens": 2330,
+      "llm_output_tokens": 147,
+      "llm_total_tokens": 2477,
+      "estimated_cost": 0.000438
+    },
+    {
+      "timestamp": "2026-02-14T11:15:22.456789",
+      "mode": "interactive",
+      "queries": 3,
+      "weather_api_requests": 2,
+      "llm_input_tokens": 6890,
+      "llm_output_tokens": 345,
+      "llm_total_tokens": 7235,
+      "estimated_cost": 0.001241
+    },
+    {
+      "timestamp": "2026-02-14T15:45:30.123456",
+      "mode": "single",
+      "queries": 1,
+      "weather_api_requests": 0,
+      "llm_input_tokens": 1065,
+      "llm_output_tokens": 22,
+      "llm_total_tokens": 1087,
+      "estimated_cost": 0.000173
+    }
+  ]
+}
